@@ -25,7 +25,7 @@ nav_order: 4
         <h6 class="title font-weight-bold mb-1">
           <a href="https://youtu.be/pS037djUoe0">MolSS Reading Group</a>
         </h6>
-        <div class="mb-0"><em><a href="https://arxiv.org/pdf/2512.02636">Joint Distillation for Fast Likelihood Evaluation and Sampling in Flow-based Models</a></em> (F2D2) &middot; <span class="text-muted">Jan 2026</span> &middot; <a href="https://youtu.be/pS037djUoe0">Recording</a></div>
+        <div class="mb-0">Joint distillation for fast likelihood evaluation and sampling in flow-based models (<a href="https://arxiv.org/pdf/2512.02636">F2D2</a>) &middot; <span class="text-muted">Jan 2026</span> &middot; <a href="https://youtu.be/pS037djUoe0">Recording</a></div>
       </li>
       <li class="list-group-item px-1 py-3">
         <h6 class="title font-weight-bold mb-1">Sony Expo Event @ NeurIPS 2024</h6>
