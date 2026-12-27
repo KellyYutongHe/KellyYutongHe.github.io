@@ -5,4 +5,4 @@ inline: true
 display: true
 ---
 
-I am a winner of the Qualcomm Innovation Fellowship (North America) 2026.
+I am a winner of the <a href="https://www.qualcomm.com/research/university-relations/innovation-fellowship/2026-north-america">Qualcomm Innovation Fellowship (North America) 2026</a>.

@@ -34,30 +34,30 @@
   contents:
     - year: 2026
       items:
-        - Qualcomm Innovation Fellowship
+        - '<a href="https://www.qualcomm.com/research/university-relations/innovation-fellowship/2026-north-america">Qualcomm Innovation Fellowship</a>'
     - year: 2025
       items:
-        - NeurIPS 2025 Top Reviewer
+        - '<a href="https://neurips.cc/Conferences/2025/ProgramCommittee">NeurIPS 2025 Top Reviewer</a>'
     - year: 2022
       items:
-        - Outstanding Paper at ICLR 2022
+        - '<a href="https://blog.iclr.cc/2022/04/20/announcing-the-iclr-2022-outstanding-paper-award-recipients/">Outstanding Paper at ICLR 2022</a>'
     - year: 2021
       items:
-        - 2nd place in Alexa Prize Socialbot Grand Challenge 4
+        - '2nd place in <a href="https://developer.amazon.com/alexaprize/challenges/past-challenges/sgc4/sgc4-proceedings">Alexa Prize Socialbot Grand Challenge 4</a>'
     - year: 2020
       items:
-        - Siebel Scholar 2020–2021
+        - '<a href="https://news.stanford.edu/thedish/2020/10/08/16-stanford-graduate-students-named-2021-siebel-scholars/">Siebel Scholar 2020–2021</a>'
     - year: 2019–2020
       items:
-        - Best Project Awards at Stanford CS 229, CS 224N, CS 230
+        - 'Best Project Awards at Stanford <a href="https://cs229.stanford.edu/proj2019aut/data/assignment_308832_raw/26623152.pdf">CS 229</a>, <a href="https://web.stanford.edu/class/archive/cs/cs224n/cs224n.1204/reports/custom/report50.pdf">CS 224N</a>, <a href="https://arxiv.org/pdf/2101.06025.pdf">CS 230</a>'
     - year: 2019
       items:
         - Doris Ermine Smith Award for Achievement in Mathematics
-        - Phi Beta Kappa
+        - '<a href="https://www.rochester.edu/college/pbk/">Phi Beta Kappa</a>'
     - year: 2018
       items:
-        - University of Rochester Research Presentation Award
-        - University of Rochester Discovery Grant
+        - '<a href="https://www.rochester.edu/college/ugresearch/events/expo-overview.html">University of Rochester Research Presentation Award</a>'
+        - '<a href="https://www.rochester.edu/college/ugresearch/funding/discover-grant/index.html">University of Rochester Discovery Grant</a>'
     - year: 2017
       items:
         - Xerox Engineering Research Fellowship
