@@ -1,0 +1,8 @@
+- title: "CMU 10-799: Diffusion & Flow Matching"
+  description: "CMU's first course dedicated to diffusion models and flow matching, designed and taught from scratch in Spring 2026. Built as an experiment in AI-native education—no exams, AI tools welcome, and cumulative homework where students build image generation systems from scratch. All lectures, homework, and self-study guides are open-sourced."
+  img: "assets/img/10799_header.jpg"
+  redirect: "https://kellyyutonghe.github.io/10799S26/"
+
+- title: "Guest Lectures & TA Experience"
+  description: "Guest lectures, recitations, and TA roles on diffusion models, probabilistic graphical models, and deep learning at CMU, Stanford, and Rochester."
+  redirect: "/teaching/lectures-and-ta/"

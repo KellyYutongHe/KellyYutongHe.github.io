@@ -10,10 +10,10 @@ layout: default
           </header>
 
           <article>
-            <p>
-              The nicer version of page is still under construction, for now please click on the PDF icon to view the PDF version of my CV (which is probably also outdated :)), thank you! :)
+            <p class="text-muted">
+              For a full list of publications, see the <a href="{{ '/publications/' | relative_url }}">Publications</a> page. Click the PDF icon above for the printable PDF version.
             </p>
-            <!-- <div class="cv">
+            <div class="cv">
               {% for entry in site.data.cv %}
                 <div class="card mt-3 p-3">
                   <h3 class="card-title font-weight-medium">{{ entry.title }}</h3>
@@ -25,14 +25,14 @@ layout: default
                   {% elsif entry.type == "nested_list" %}
                     {% include cv/nested_list.html %}
                   {% elsif entry.type == "time_table" %}
-                   {% include cv/time_table.html %}
+                    {% include cv/time_table.html %}
                   {% else %}
                     {{ entry.contents }}
                   {% endif %}
                   </div>
                 </div>
               {% endfor %}
-              </div> -->
+            </div>
           </article>
 
         </div>
