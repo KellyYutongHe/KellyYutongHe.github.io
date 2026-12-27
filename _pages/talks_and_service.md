@@ -25,11 +25,11 @@ nav_order: 4
         <h6 class="title font-weight-bold mb-1">
           <a href="https://youtu.be/pS037djUoe0">MolSS Reading Group</a>
         </h6>
-        <div class="mb-0"><em>Joint Distillation for Fast Likelihood Evaluation and Sampling in Flow-based Models (F2D2)</em> &middot; <span class="text-muted">Jan 2026</span> &middot; <a href="https://youtu.be/pS037djUoe0">Recording</a></div>
+        <div class="mb-0">Fast likelihood evaluation and sampling in flow-based models &middot; <span class="text-muted">Jan 2026</span> &middot; <a href="https://youtu.be/pS037djUoe0">Recording</a></div>
       </li>
       <li class="list-group-item px-1 py-3">
         <h6 class="title font-weight-bold mb-1">Sony Expo Event @ NeurIPS 2024</h6>
-        <div class="mb-0">Automated black-box prompt engineering (PRISM) and training-free blind inverse problem solving (LADiBI) &middot; <span class="text-muted">Dec 2024</span></div>
+        <div class="mb-0">Automated black-box prompt engineering and training-free blind inverse problem solving &middot; <span class="text-muted">Dec 2024</span></div>
       </li>
       <li class="list-group-item px-1 py-3">
         <h6 class="title font-weight-bold mb-1">Shanghai Jiao Tong University</h6>
