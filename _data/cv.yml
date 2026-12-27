@@ -231,10 +231,10 @@
         - '<a href="https://cmu-l3.github.io/flows2026/">Frontiers of Flows for Generative AI</a> Workshop — Featured Talk &amp; Closing Panelist'
     - year: Jan 2026
       items:
-        - '<a href="https://youtu.be/pS037djUoe0">MolSS Reading Group</a> — Fast likelihood evaluation and sampling in flow-based models (<a href="https://youtu.be/pS037djUoe0">Recording</a>)'
+        - '<a href="https://youtu.be/pS037djUoe0">MolSS Reading Group</a> — <a href="https://arxiv.org/pdf/2512.02636">F2D2: Joint Distillation for Fast Likelihood Evaluation and Sampling in Flow-based Models</a> (<a href="https://youtu.be/pS037djUoe0">Recording</a>)'
     - year: Dec 2024
       items:
-        - "Sony Expo Event @ NeurIPS 2024 — Automated black-box prompt engineering and training-free blind inverse problem solving"
+        - 'Sony Expo Event @ NeurIPS 2024 — Automated black-box prompt engineering (<a href="https://arxiv.org/pdf/2403.19103.pdf">PRISM</a>) and training-free blind inverse problem solving (<a href="https://arxiv.org/pdf/2412.00557">LADiBI</a>)'
     - year: Sep 2023
       items:
         - "Shanghai Jiao Tong University — Diffusion models and controllable generation"
