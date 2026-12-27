@@ -6,47 +6,74 @@ description: Teaching roles across Carnegie Mellon University, Stanford Universi
 nav: false
 ---
 
-### Carnegie Mellon University
+<p class="mb-4">
+  <a href="{{ '/teaching/' | relative_url }}">&larr; Back to Teaching &amp; Mentoring</a>
+</p>
 
-| Term | Course | Role |
-| :--- | :--- | :--- |
-| Fall 2026 | 10-417: Intermediate Deep Learning | Guest lecturer on Diffusion Models |
-| Spring 2026 | [10-799: Diffusion & Flow Matching](https://kellyyutonghe.github.io/10799S26/) | Instructor (designed from scratch) |
-| Spring 2026 | 10-708: Probabilistic Graphical Models | Guest recitation lecturer on MCMC |
-| Fall 2025 | 10-417: Intermediate Deep Learning | Guest lecturer on Diffusion Models |
-| Spring 2025 | 10-708: Probabilistic Graphical Models | TA & recitation lecturer (MCMC, diffusion models) |
-| Spring 2025 | 10-707: Advanced Deep Learning | Guest lecturer on Diffusion Models |
-| Fall 2024 | 10-708: Probabilistic Graphical Models | TA & recitation lecturer (MCMC, diffusion models) |
-| Fall 2024 | 10-417: Intermediate Deep Learning | Guest lecturer on Diffusion Models |
-| Spring 2024 | 10-707: Advanced Deep Learning | Guest lecturer on Diffusion Models |
-| Fall 2023 | 10-417: Intermediate Deep Learning | Guest lecturer on Diffusion Models |
-| Spring 2023 | 10-707: Advanced Deep Learning | Guest lecturer on Diffusion Models |
-| Fall 2022 | 10-417: Intermediate Deep Learning | Guest lecturer on Diffusion Models |
+<div class="cv">
+  <div class="card mt-3 p-3">
+    <h3 class="card-title font-weight-medium mb-3">Carnegie Mellon University</h3>
+    <ul class="card-text font-weight-light list-group list-group-flush">
+      <li class="list-group-item px-1 py-3">
+        <h6 class="title font-weight-bold mb-1">
+          <a href="https://kellyyutonghe.github.io/10799S26/">10-799: Diffusion &amp; Flow Matching</a>
+        </h6>
+        <div class="mb-0">Instructor (designed from scratch) &middot; <span class="text-muted">Spring 2026</span></div>
+      </li>
+      <li class="list-group-item px-1 py-3">
+        <h6 class="title font-weight-bold mb-1">10-417: Intermediate Deep Learning</h6>
+        <div class="mb-0">Guest lecturer on Diffusion Models &middot; <span class="text-muted">Fall 2022, 2023, 2024, 2025, 2026</span></div>
+      </li>
+      <li class="list-group-item px-1 py-3">
+        <h6 class="title font-weight-bold mb-1">10-708: Probabilistic Graphical Models</h6>
+        <div class="mb-1">Guest recitation lecturer on MCMC &middot; <span class="text-muted">Spring 2026</span></div>
+        <div class="mb-0">TA &amp; recitation lecturer (MCMC, diffusion models) &middot; <span class="text-muted">Fall 2024, Spring 2025</span></div>
+      </li>
+      <li class="list-group-item px-1 py-3">
+        <h6 class="title font-weight-bold mb-1">10-707: Advanced Deep Learning</h6>
+        <div class="mb-0">Guest lecturer on Diffusion Models &middot; <span class="text-muted">Spring 2023, 2024, 2025</span></div>
+      </li>
+    </ul>
+  </div>
 
-<br>
+  <div class="card mt-4 p-3">
+    <h3 class="card-title font-weight-medium mb-3">Stanford University</h3>
+    <ul class="card-text font-weight-light list-group list-group-flush">
+      <li class="list-group-item px-1 py-3">
+        <h6 class="title font-weight-bold mb-1">CS 228: Probabilistic Graphical Models</h6>
+        <div class="mb-0">TA &amp; recitation lecturer on MCMC &middot; <span class="text-muted">Winter 2021, 2022</span></div>
+      </li>
+      <li class="list-group-item px-1 py-3">
+        <h6 class="title font-weight-bold mb-1">CS 236: Deep Generative Models</h6>
+        <div class="mb-0">TA &amp; recitation lecturer on neural networks &middot; <span class="text-muted">Fall 2021</span></div>
+      </li>
+    </ul>
+  </div>
 
-### Stanford University
-
-| Term | Course | Role |
-| :--- | :--- | :--- |
-| Winter 2022 | CS 228: Probabilistic Graphical Models | TA & recitation lecturer on MCMC |
-| Fall 2021 | CS 236: Deep Generative Models | TA & recitation lecturer on neural networks |
-| Winter 2021 | CS 228: Probabilistic Graphical Models | TA & recitation lecturer on MCMC |
-
-<br>
-
-### University of Rochester
-
-| Term | Course | Role |
-| :--- | :--- | :--- |
-| Spring 2019 | CSC 249/449: Machine Vision | Teaching Assistant |
-| Fall 2018 | DSC 262/462: Computational Introduction to Statistics | Teaching Assistant |
-| Spring 2018 | CSC 242/442: Data Mining | Teaching Assistant |
-| Spring 2018 | MTH 150: Discrete Mathematics | Teaching Assistant |
-| Fall 2017 | CSC 242/442: Artificial Intelligence | Teaching Assistant |
-| Fall 2017 | CSC 261/461: Database System | Teaching Assistant |
-| Fall 2017 | MTH 201: Introduction to Probability | Teaching Assistant |
-| Spring 2017 | CSC 172: Data Structures and Algorithms | Workshop Leader |
-| Spring 2017 | MTH 162: Calculus IIA | Workshop Leader |
-| Fall 2016 | CSC 171: Introduction to Computer Science | Workshop Leader |
-| Fall 2016 | MTH 141: Calculus I | Workshop Leader |
+  <div class="card mt-4 p-3">
+    <h3 class="card-title font-weight-medium mb-3">University of Rochester</h3>
+    <ul class="card-text font-weight-light list-group list-group-flush">
+      <li class="list-group-item px-1 py-3">
+        <h6 class="title font-weight-bold mb-2">Teaching Assistant</h6>
+        <ul class="mb-0 pl-3" style="line-height: 1.8;">
+          <li>CSC 249/449: Machine Vision <span class="text-muted">(Spring 2019)</span></li>
+          <li>DSC 262/462: Computational Introduction to Statistics <span class="text-muted">(Fall 2018)</span></li>
+          <li>CSC 242/442: Data Mining <span class="text-muted">(Spring 2018)</span></li>
+          <li>MTH 150: Discrete Mathematics <span class="text-muted">(Spring 2018)</span></li>
+          <li>CSC 242/442: Artificial Intelligence <span class="text-muted">(Fall 2017)</span></li>
+          <li>CSC 261/461: Database System <span class="text-muted">(Fall 2017)</span></li>
+          <li>MTH 201: Introduction to Probability <span class="text-muted">(Fall 2017)</span></li>
+        </ul>
+      </li>
+      <li class="list-group-item px-1 py-3">
+        <h6 class="title font-weight-bold mb-2">Workshop Leader</h6>
+        <ul class="mb-0 pl-3" style="line-height: 1.8;">
+          <li>CSC 172: Data Structures and Algorithms <span class="text-muted">(Spring 2017)</span></li>
+          <li>MTH 162: Calculus IIA <span class="text-muted">(Spring 2017)</span></li>
+          <li>CSC 171: Introduction to Computer Science <span class="text-muted">(Fall 2016)</span></li>
+          <li>MTH 141: Calculus I <span class="text-muted">(Fall 2016)</span></li>
+        </ul>
+      </li>
+    </ul>
+  </div>
+</div>
