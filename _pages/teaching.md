@@ -44,7 +44,7 @@ nav_order: 3
 
 <h2 class="mt-5">Mentoring</h2>
 <p>
-  During my PhD, I have had the privilege of mentoring several wonderful master's and undergraduate students on research:
+  During my PhD, I have had the privilege of mentoring many wonderful master's and undergraduate students on research. Here are some of the students I have co-authored papers with:
 </p>
 <ul>
   <li><strong><a href="https://shin-woocheol.github.io/">Woocheol Shin</a></strong> — Master's @ KAIST</li>
