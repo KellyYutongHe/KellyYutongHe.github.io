@@ -22,8 +22,10 @@ nav_order: 4
         <div class="mb-0">Featured Talk &amp; Closing Panelist &middot; <span class="text-muted">Mar 2026</span></div>
       </li>
       <li class="list-group-item px-1 py-3">
-        <h6 class="title font-weight-bold mb-1">MolSS Reading Group</h6>
-        <div class="mb-0"><em>Joint Distillation for Fast Likelihood Evaluation and Sampling in Flow-based Models (F2D2)</em> &middot; <span class="text-muted">Jan 2026</span></div>
+        <h6 class="title font-weight-bold mb-1">
+          <a href="https://youtu.be/pS037djUoe0">MolSS Reading Group</a>
+        </h6>
+        <div class="mb-0"><em>Joint Distillation for Fast Likelihood Evaluation and Sampling in Flow-based Models (F2D2)</em> &middot; <span class="text-muted">Jan 2026</span> &middot; <a href="https://youtu.be/pS037djUoe0">Recording</a></div>
       </li>
       <li class="list-group-item px-1 py-3">
         <h6 class="title font-weight-bold mb-1">Sony Expo Event @ NeurIPS 2024</h6>
