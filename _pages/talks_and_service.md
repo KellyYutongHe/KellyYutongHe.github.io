@@ -28,7 +28,9 @@ nav_order: 4
         <div class="mb-0">Joint distillation for fast likelihood evaluation and sampling in flow-based models (<a href="https://arxiv.org/pdf/2512.02636">F2D2</a>) &middot; <span class="text-muted">Jan 2026</span> &middot; <a href="https://youtu.be/pS037djUoe0">Recording</a></div>
       </li>
       <li class="list-group-item px-1 py-3">
-        <h6 class="title font-weight-bold mb-1">Sony Expo Event @ NeurIPS 2024</h6>
+        <h6 class="title font-weight-bold mb-1">
+          <a href="https://neurips.cc/virtual/2024/expo-workshop/100325">Sony Expo Event @ NeurIPS 2024</a>
+        </h6>
         <div class="mb-0">Automated black-box prompt engineering (<a href="https://arxiv.org/pdf/2403.19103.pdf">PRISM</a>) and training-free blind inverse problem solving (<a href="https://arxiv.org/pdf/2412.00557">LADiBI</a>) &middot; <span class="text-muted">Dec 2024</span></div>
       </li>
       <li class="list-group-item px-1 py-3">

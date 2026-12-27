@@ -234,7 +234,7 @@
         - '<a href="https://youtu.be/pS037djUoe0">MolSS Reading Group</a> — Joint distillation for fast likelihood evaluation and sampling in flow-based models (<a href="https://arxiv.org/pdf/2512.02636">F2D2</a>) (<a href="https://youtu.be/pS037djUoe0">Recording</a>)'
     - year: Dec 2024
       items:
-        - 'Sony Expo Event @ NeurIPS 2024 — Automated black-box prompt engineering (<a href="https://arxiv.org/pdf/2403.19103.pdf">PRISM</a>) and training-free blind inverse problem solving (<a href="https://arxiv.org/pdf/2412.00557">LADiBI</a>)'
+        - '<a href="https://neurips.cc/virtual/2024/expo-workshop/100325">Sony Expo Event @ NeurIPS 2024</a> — Automated black-box prompt engineering (<a href="https://arxiv.org/pdf/2403.19103.pdf">PRISM</a>) and training-free blind inverse problem solving (<a href="https://arxiv.org/pdf/2412.00557">LADiBI</a>)'
     - year: Sep 2023
       items:
         - "Shanghai Jiao Tong University — Diffusion models and controllable generation"
