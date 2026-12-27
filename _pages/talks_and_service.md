@@ -17,7 +17,7 @@ nav_order: 4
       </li>
       <li class="list-group-item px-1 py-3">
         <h6 class="title font-weight-bold mb-1">
-          <a href="https://cmu-l3.github.io/flows2026/">Frontiers of Flows for Generative AI</a> (CMU L3 Lab / MFAI)
+          <a href="https://cmu-l3.github.io/flows2026/">Frontiers of Flows for Generative AI</a> Workshop
         </h6>
         <div class="mb-0">Featured Talk &amp; Closing Panelist &middot; <span class="text-muted">Mar 2026</span></div>
       </li>
