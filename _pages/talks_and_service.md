@@ -57,13 +57,4 @@ nav_order: 4
       </li>
     </ul>
   </div>
-
-  <div class="card mt-4 p-3">
-    <h3 class="card-title font-weight-medium mb-3">Reviewing</h3>
-    <ul class="card-text font-weight-light list-group list-group-flush">
-      <li class="list-group-item px-1 py-3">
-        <strong>ICLR</strong> (2026, Program Committee) &middot; <strong>NeurIPS</strong> (2025, <a href="https://neurips.cc/Conferences/2025/ProgramCommittee">Top Reviewer</a>)
-      </li>
-    </ul>
-  </div>
 </div>

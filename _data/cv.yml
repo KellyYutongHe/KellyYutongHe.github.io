@@ -243,15 +243,12 @@
         - '<a href="https://trustmlresearch.github.io/seminar-talks/index_Yutong_He.html">RIKEN / TrustML Young Scientist Seminars</a> — Diffusion models and controllable generation'
         - "University of Tokyo — Diffusion models and controllable generation"
 
-- title: Service &amp; Workshop Organization
+- title: Workshop Organization
   type: time_table
   contents:
     - year: Sep 2026
       items:
         - 'Co-organizer, <a href="https://efficientvg.github.io/workshops/eccv2026.html">Efficient Visual Generation (EVG) Workshop @ ECCV 2026</a>'
-    - year: 2025–2026
-      items:
-        - 'Reviewer / Program Committee: ICLR 2026, NeurIPS 2025 (<a href="https://neurips.cc/Conferences/2025/ProgramCommittee">Top Reviewer</a>)'
 
 - title: Leadership and Mentorship
   type: time_table
